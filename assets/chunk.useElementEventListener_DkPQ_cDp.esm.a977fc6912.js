@@ -1,0 +1,2 @@
+import{a as e,y as n}from"./chunk.index_DqGc8uuP.esm.js";import{u as t}from"./chunk.hooks_CChNgsQV.esm.js";function o(o){const{loading:r}=t(),{element:s}=e();n((()=>{var e;if(s&&!0!==r)return Object.entries(o).forEach((([e,n])=>{s.addEventListener(e,n)})),null===(e=null==s?void 0:s._eventListenerReadyPromiseResolve)||void 0===e||e.call(s),()=>{Object.entries(o).forEach((([e,n])=>{null==s||s.removeEventListener(e,n)}))}}),[s,r,o])}export{o as u};
+//# sourceMappingURL=chunk.useElementEventListener_DkPQ_cDp.esm.js.map

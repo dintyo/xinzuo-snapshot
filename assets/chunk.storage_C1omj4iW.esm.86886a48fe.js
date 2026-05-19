@@ -1,0 +1,2 @@
+import{i as t}from"./chunk.window_BV7pwtSs.esm.js";function e(e){const s=e?"sessionStorage":"localStorage";try{const e=t[s],o="__storage_test__";return e.setItem(o,o),e.removeItem(o),!0}catch(t){return!1}}function s(s,o,{session:r}={}){if(!e(r))return!1;return t[r?"sessionStorage":"localStorage"].setItem(s,o),!0}function o(s,{session:o}={}){if(!e(o))return null;return t[o?"sessionStorage":"localStorage"].getItem(s)}export{o as g,s};
+//# sourceMappingURL=chunk.storage_C1omj4iW.esm.js.map
